@@ -6,7 +6,6 @@ const NAV_LINKS = ['Home', 'Features', 'How it works', 'Pricing']
 
 const FEATURES = [
   {
-    
     icon: '🤖',
     title: 'AI-Powered Coding',
     desc: 'Kiro writes the code so you can focus on architecture, decisions, and what truly matters.',
